@@ -3,6 +3,7 @@ import csv
 import json
 import logging
 from pathlib import Path
+from datetime import date
 
 log = logging.getLogger(__name__)
 
@@ -47,6 +48,19 @@ def dedupe(events: list[dict]) -> tuple[list[dict], int]:
     unique = list(by_key.values())
     return unique, len(events) - len(unique)
 
+def remove_finished(events: list[dict], today: str | None = None) -> tuple[list[dict], int]:
+    """Drop trips that have already ended. Trips with no date ("on request") are kept.
+
+    Returns (upcoming_events, number_of_finished_removed).
+    """
+    today = today or date.today().isoformat()        # e.g. "2026-12-02"
+    upcoming = []
+    for event in events:
+        last_day = event.get("end_date") or event.get("start_date")
+        # ISO dates compare correctly as text: "2026-11-22" < "2026-12-02"
+        if last_day is None or last_day >= today:
+            upcoming.append(event)
+    return upcoming, len(events) - len(upcoming)
 
 def sort_by_date(events: list[dict]) -> list[dict]:
     # Events without a date go to the end ("9999" sorts after any real date).

@@ -34,6 +34,7 @@ def main() -> None:
     ]
     manual = storage.load_json(f"{DATA_DIR}/manual_events.json")
     events, removed = storage.dedupe(previous + manual + scraped)
+    events, finished = storage.remove_finished(events) 
     events = storage.sort_by_date(events)
 
     # 3. Save
@@ -41,8 +42,7 @@ def main() -> None:
     storage.save_csv(events, f"{DATA_DIR}/events.csv")
     storage.save_json(events, "docs/hikes.json")
 
-    print(f"\nScraped {len(scraped)} | removed {removed} duplicates | saved {len(events)} events")
-
+    print(f"\nScraped {len(scraped)} | removed {removed} duplicates | removed {finished} finished | saved {len(events)} events")
 
 if __name__ == "__main__":
     main()

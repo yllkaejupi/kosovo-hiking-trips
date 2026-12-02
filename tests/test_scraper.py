@@ -77,3 +77,14 @@ def test_events_without_date_are_not_merged():
     b = {"id": "shtegtimi:other", "title": "Rock Climbing", "start_date": None}
     events, removed = storage.dedupe([a, b])
     assert removed == 0
+
+def test_remove_finished_keeps_upcoming_and_undated():
+    events = [
+        {"id": "a", "start_date": "2026-11-22", "end_date": "2026-11-22"},  # over
+        {"id": "b", "start_date": "2026-12-01", "end_date": "2026-12-03"},  # still going
+        {"id": "c", "start_date": "2026-12-02", "end_date": None},          # today
+        {"id": "d", "start_date": None, "end_date": None},                  # on request
+    ]
+    upcoming, removed = storage.remove_finished(events, today="2026-12-02")
+    assert [e["id"] for e in upcoming] == ["b", "c", "d"]
+    assert removed == 1

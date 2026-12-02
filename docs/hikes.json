@@ -1,83 +1,83 @@
 [
   {
-    "id": "manual:hikingkosovo-tershena-2026-11-22",
+    "id": "manual:hikingkosovo-liqeni-i-gjolit-2026-12-06",
     "source": "hikingkosovo (Instagram)",
-    "title": "Tërshena e Kukësit",
+    "title": "Brezovicë – Liqeni i Gjolit",
     "category": "Hiking",
-    "difficulty": "Easy",
+    "difficulty": "Easy to moderate",
     "date_status": "scheduled",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-22",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
     "duration_days": 1,
     "duration_hours": null,
     "location": "Prishtinë",
-    "distance_km": 11,
+    "distance_km": 14,
     "elevation_gain_m": null,
     "avg_minutes_per_day": null,
     "spots_left": null,
-    "price_eur": 25,
-    "description": "Autumn hike on the Tërshena trail near Kukës, close to the Kosovo border. Through a canyon to the Shkalla e Keqe natural monument, the old towers of Rrasa and a water mill, up to 1850 m with a panoramic view. Departure 07:00 from Prishtinë; pick-ups on the way (Fushë Kosovë, Komoran, Arllat, Suharekë, Prizren). Price includes transport and guide.",
-    "url": "https://www.instagram.com/hikingkosovo/p/Df1ZJaCjCqI/"
+    "price_eur": 15,
+    "description": "Winter hike in Brezovicë on one of the most beautiful trails of the Sharr mountains, through snowy peaks up to Liqeni i Gjolit (Gjoli Lake). Afterwards a stop at Brezovicë's cafés for a warm drink. Easy to moderate in winter conditions, 14 km in total. Bus departs 07:00 from the parking behind the Palace of Youth (ex RTV-21) in Prishtinë; pick-ups in Fushë Kosovë and Ferizaj (Eli Ab); back around 17:00–18:00. €15 by bus, €10 with your own car.",
+    "url": "https://www.instagram.com/p/DgR8G6OjL2o/"
   },
   {
-    "id": "manual:peakhikersclub-maja-e-hasanit-2026-11-22",
+    "id": "manual:peakhikersclub-liqenat-kuqishte-drelaj-2026-12-06",
     "source": "peakhikersclub (Instagram)",
-    "title": "Maja e Hasanit / Lipa, Rugova",
+    "title": "Liqeni i Kuqishtes & Liqeni i Drelajve, Rugovë",
     "category": "Hiking",
     "difficulty": "Easy to moderate",
     "date_status": "scheduled",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-22",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
     "duration_days": 1,
     "duration_hours": null,
     "location": "Prishtinë",
-    "distance_km": 8,
+    "distance_km": 10,
     "elevation_gain_m": null,
     "avg_minutes_per_day": null,
     "spots_left": null,
     "price_eur": 15,
-    "description": "Ridge hike to Maja e Hasanit (Lipa, 1900 m) above Peja in the Rugova mountains, known for its rocky formations and views over Peja and the Dukagjin plain. About 8 km round trip, suitable for beginners. Bus departs 06:45 from Ulpianë, Prishtinë (pick-ups in Lakrisht, Fushë Kosovë and Peja); return around 19:00. Led by a certified IML mountain leader. Price includes transport and participation.",
-    "url": "https://www.instagram.com/p/Df0DnQmjTt-/?img_index=1/"
+    "description": "Winter hike in Rugova (Bjeshkët e Nemuna) to the Kuqishte mountain lake (1843 m) and on to Drelaj Lake, with a break by the fire and mountain coffee. About 5 km each way, 10 km round trip. Bus departs 06:45 from Ulpianë, Prishtinë (opposite Interex, near QKUK); pick-ups in Lakrishtë (Fushë Kosovë), Komoran, Orllat and Pejë at 08:30. Led by a certified mountain leader. €15 by bus, €10 with your own car.",
+    "url": "https://www.instagram.com/p/DgSjvuxDmQo/"
   },
   {
-    "id": "manual:mountaintour-gryka-e-motines-2026-11-22",
-    "source": "Mountain Tour (Instagram)",
-    "title": "Gryka e Motinës – Dragobi",
-    "category": "Hiking",
-    "difficulty": "Easy to moderate",
-    "date_status": "scheduled",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-22",
-    "duration_days": 1,
-    "duration_hours": null,
-    "location": "Prishtinë",
-    "distance_km": 9,
-    "elevation_gain_m": 650,
-    "avg_minutes_per_day": null,
-    "spots_left": null,
-    "price_eur": 20,
-    "description": "Autumn hike through the Motina gorge in Dragobi, Tropojë, in the Albanian Alps: a glacial valley with steep slopes, dense pine forests and the Motina river. About 9 km round trip, suitable for beginners. Bus departs 07:00 from Prishtina train station, 08:45 from Gjakova. Bring a biometric ID or passport (the trip crosses into Albania). Price includes transport, guide and group participation. Booking deadline: Saturday 19:00.",
-    "url": "https://www.instagram.com/p/Df4av0HDbbj/?img_index=1"
-  },
-  {
-    "id": "manual:klubialpinprishtina-maja-e-sukes-2026-11-22",
-    "source": "Klubi Alpin Prishtina (Facebook)",
-    "title": "Maja e Sukës, Gollak",
+    "id": "manual:peakboundadventures-zalli-i-rupes-2026-12-06",
+    "source": "peakboundadventures (Instagram)",
+    "title": "Zalli i Rupës, Bjeshkët e Nemuna",
     "category": "Hiking",
     "difficulty": "Easy",
     "date_status": "scheduled",
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-22",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
     "duration_days": 1,
     "duration_hours": null,
     "location": "Prishtinë",
-    "distance_km": null,
+    "distance_km": 10,
     "elevation_gain_m": null,
     "avg_minutes_per_day": null,
     "spots_left": null,
     "price_eur": 15,
-    "description": "Easy hike in the Gollak region near Prapashticë and Nishec, up to Maja e Sukës (1145 m), the highest point of the area, with views over the whole region to the border. Suitable for everyone, including children and first-time hikers. Bus departs 08:00 from the Prishtina train station parking.",
-    "url": "https://www.facebook.com/KlubiAlpinPrishtina"
+    "description": "Easy winter hike to Zalli i Rupës in Bjeshkët e Nemuna, snowy landscapes and mountain views; suitable for beginners. 5 km each way, 10 km in total. Bus departs 07:00 from Prishtinë with stops in Fushë Kosovë (07:15), Komoran (07:30) and Pejë (08:15); the group meets at 08:30 in Deçan (at Interex). €15 by bus, €10 with your own car. Limited spots.",
+    "url": "https://www.instagram.com/p/DgUpCaKiPoC/"
+  },
+  {
+    "id": "manual:peakboundadventures-ohrid-korce-guri-i-cjapit-2026-12-12",
+    "source": "peakboundadventures (Instagram)",
+    "title": "Ohër, Korçë, Pogradec & Guri i Cjapit",
+    "category": "Hiking",
+    "difficulty": "Moderate",
+    "date_status": "scheduled",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "duration_days": 2,
+    "duration_hours": null,
+    "location": "Prishtinë",
+    "distance_km": 15,
+    "elevation_gain_m": null,
+    "avg_minutes_per_day": null,
+    "spots_left": null,
+    "price_eur": 70,
+    "description": "Two-day winter trip. Day 1: Lake Ohrid, Pogradec, then Korçë with a hotel night, the old bazaar and a traditional dinner with music. Day 2: hike in Bredhi i Drenovës National Park up to Guri i Cjapit (1770 m), 15 km in 5–6 hours, moderate depending on winter conditions; back to Kosovo in the afternoon. Departs 06:00 from Prishtinë (Rrethi me Flamur), with pick-ups in Fushë Kosovë and Ferizaj. €70 includes transport, hotel with breakfast and organisation. Bring documents for the border crossing.",
+    "url": "https://www.instagram.com/p/DgdGeX6N7_p/"
   },
   {
     "id": "shtegtimi:ekspedita-ne-olimp-mytikas",
@@ -94,11 +94,11 @@
     "distance_km": 17,
     "elevation_gain_m": 1960,
     "avg_minutes_per_day": 300,
-    "spots_left": 19,
-    "price_eur": null,
-    "description": "3-day hiking adventure with local guides in Prishtinë. Moderate difficulty. Mali i Olimpit ngrihet mbi bregdetin e Egjeut në veri të Greqisë dhe është mali",
+    "spots_left": 18,
+    "price_eur": 280,
+    "description": "3-day hiking adventure with local guides in Prishtinë. Intermediate difficulty. Mali i Olimpit ngrihet mbi bregdetin e Egjeut në veri të Greqisë dhe është",
     "url": "https://shtegtimi.com/tours/ekspedita-ne-olimp-mytikas",
-    "scraped_at": "2026-11-19T17:08:52+00:00"
+    "scraped_at": "2026-12-02T17:59:02+00:00"
   },
   {
     "id": "shtegtimi:peaks-of-the-balkans-6-day-wilderness-circuit",
@@ -119,7 +119,7 @@
     "price_eur": 695,
     "description": "6-day trekking adventure with local guides in Theth, Albania. Advanced difficulty. Walk from Theth to Valbonë, cross the pastures of Dobërdol and continue",
     "url": "https://shtegtimi.com/tours/peaks-of-the-balkans-6-day-wilderness-circuit",
-    "scraped_at": "2026-11-19T17:08:50+00:00"
+    "scraped_at": "2026-12-02T17:59:00+00:00"
   },
   {
     "id": "shtegtimi:peaks-of-the-balkans-9-day-alpine-highlights",
@@ -143,6 +143,27 @@
     "scraped_at": "2026-11-19T17:08:54+00:00"
   },
   {
+    "id": "shtegtimi:peaks-of-the-balkans-8-day-alpine-highlights",
+    "source": "shtegtimi",
+    "title": "Peaks of the Balkans — 8-Day Alpine Highlights",
+    "category": "Hiking",
+    "difficulty": "Advanced",
+    "date_status": "scheduled",
+    "start_date": "2027-09-04",
+    "end_date": "2027-09-11",
+    "duration_days": 8,
+    "location": "Shkodër, Albania",
+    "duration_hours": null,
+    "distance_km": 98,
+    "elevation_gain_m": 5975,
+    "avg_minutes_per_day": 420,
+    "spots_left": 8,
+    "price_eur": 795,
+    "description": "8-day hiking adventure with local guides in Shkodër, Albania. Advanced difficulty. Start with a short walk to the Blue Eye, cross Valbona Pass, continue th",
+    "url": "https://shtegtimi.com/tours/peaks-of-the-balkans-8-day-alpine-highlights",
+    "scraped_at": "2026-12-02T17:59:04+00:00"
+  },
+  {
     "id": "shtegtimi:four-peaks-in-four-days-sharr-to-valbona",
     "source": "shtegtimi",
     "title": "Four Peaks in Four Days — Sharr to Valbona",
@@ -161,7 +182,7 @@
     "price_eur": null,
     "description": "4-day trekking adventure with local guides in Prizren, Sharr Mountains & Valbona Valley. Advanced difficulty. Four days in the mountains, with a new summit",
     "url": "https://shtegtimi.com/tours/four-peaks-in-four-days-sharr-to-valbona",
-    "scraped_at": "2026-11-19T17:08:55+00:00"
+    "scraped_at": "2026-12-02T17:59:05+00:00"
   },
   {
     "id": "shtegtimi:rock-climbing",
@@ -182,7 +203,7 @@
     "price_eur": 25,
     "description": "4 hours rock climbing adventure with local guides in Prizren, Kosovo. Beginner difficulty. Përjeto ngjitjen në shkëmb dhe mëso bazat e këtij sporti në një",
     "url": "https://shtegtimi.com/tours/rock-climbing",
-    "scraped_at": "2026-11-19T17:08:57+00:00"
+    "scraped_at": "2026-12-02T17:59:07+00:00"
   },
   {
     "id": "shtegtimi:livadica-glacial-lake-high-scardus-trail-segment",
@@ -203,7 +224,7 @@
     "price_eur": 45,
     "description": "1-day hiking adventure with local guides in Brezovica, Kosovo. Intermediate difficulty. Above Brezovica, the route climbs from the ski centre across open s",
     "url": "https://shtegtimi.com/tours/livadica-glacial-lake-high-scardus-trail-segment",
-    "scraped_at": "2026-11-19T17:08:59+00:00"
+    "scraped_at": "2026-12-02T17:59:09+00:00"
   },
   {
     "id": "shtegtimi:the-sharr-alpine-traverse-luboten-peak-to-jazhinca-lake",
@@ -224,7 +245,7 @@
     "price_eur": null,
     "description": "2-day trekking adventure with local guides in Shtrazha. Challenging difficulty. We start this day early — earlier than you'll want to, but trust us on this",
     "url": "https://shtegtimi.com/tours/the-sharr-alpine-traverse-luboten-peak-to-jazhinca-lake",
-    "scraped_at": "2026-11-19T17:09:01+00:00"
+    "scraped_at": "2026-12-02T17:59:11+00:00"
   },
   {
     "id": "shtegtimi:valbona-theth-trek-syri-i-kalter-blue-eye",
@@ -245,7 +266,7 @@
     "price_eur": null,
     "description": "2-day trekking adventure with local guides in Prizren, Kosovo. Challenging difficulty. Two days deep in the heart of the Albanian Alps, full of movement an",
     "url": "https://shtegtimi.com/tours/valbona-theth-trek-syri-i-kalter-blue-eye",
-    "scraped_at": "2026-11-19T17:09:02+00:00"
+    "scraped_at": "2026-12-02T17:59:13+00:00"
   },
   {
     "id": "shtegtimi:via-ferrata-panorama-prizren",
@@ -266,7 +287,7 @@
     "price_eur": 30,
     "description": "2 hours via ferrata adventure with local guides in Prizren, Kosovo. Climb the cliffs above Prizren's gorge on a fixed steel route facing the Sharr Mountain",
     "url": "https://shtegtimi.com/tours/via-ferrata-panorama-prizren",
-    "scraped_at": "2026-11-19T17:09:04+00:00"
+    "scraped_at": "2026-12-02T17:59:14+00:00"
   },
   {
     "id": "shtegtimi:gjipe-canyon-rock-climbing-escape",
@@ -287,7 +308,7 @@
     "price_eur": null,
     "description": "3-day rock climbing adventure with local guides in Tirana, Albania. Beginner difficulty. This is a two full days of limestone climb, and quiet nights under",
     "url": "https://shtegtimi.com/tours/gjipe-canyon-rock-climbing-escape",
-    "scraped_at": "2026-11-19T17:09:06+00:00"
+    "scraped_at": "2026-12-02T17:59:16+00:00"
   },
   {
     "id": "shtegtimi:the-best-of-high-scardus-stage-03-jazhinca-lake-experience",
@@ -308,6 +329,6 @@
     "price_eur": 50,
     "description": "Guided day trek to Jazhinca Lake on the High Scardus Trail, Sharr Mountains, Kosovo. Small groups, local guides, glacial lake views.",
     "url": "https://shtegtimi.com/tours/the-best-of-high-scardus-stage-03-jazhinca-lake-experience",
-    "scraped_at": "2026-11-19T17:09:08+00:00"
+    "scraped_at": "2026-12-02T17:59:18+00:00"
   }
 ]
